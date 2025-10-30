@@ -1,0 +1,26 @@
+# NLP & models
+transformers==4.40.0
+datasets==2.13.1
+sentencepiece
+
+# Classic NLP
+nltk==3.8.1
+spacy==3.5.0
+gensim==4.3.1
+
+# Data science & plotting
+pandas==2.2.0
+scikit-learn==1.2.2
+matplotlib==3.7.1
+seaborn==0.12.2
+wordcloud==1.8.2
+
+# Forecasting
+prophet==1.1.4
+
+# Serving
+streamlit==1.25.0
+
+# Utilities
+pyarrow==11.0.0
+tqdm==4.65.0
